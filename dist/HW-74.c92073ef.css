@@ -1,0 +1,35 @@
+body {
+  background-color: #faebd7;
+}
+
+.title {
+  text-align: center;
+  font-family: Griffy, system-ui;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.style-box {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.new-game-btn {
+  cursor: pointer;
+  background-color: azure;
+  border: 5px double #000;
+  border-radius: 10px;
+  padding: 14px;
+  font-family: Griffy, system-ui;
+  font-size: 14px;
+  transition-property: box-shadow;
+  transition-duration: .15s;
+  transition-timing-function: ease;
+  box-shadow: 0 0 1px 1px #000;
+
+  &:hover {
+    box-shadow: 0 0 2px 2px #000;
+  }
+}
+/*# sourceMappingURL=HW-74.c92073ef.css.map */

@@ -1,0 +1,15 @@
+{
+  "name": "hw-74",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel src/index.html"
+  },
+  "author": "Filip Litvin",
+  "license": "ISC",
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "parcel": "^2.16.4",
+    "simple-notify": "^1.0.6"
+  }
+}
